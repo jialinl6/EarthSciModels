@@ -757,6 +757,19 @@
             }
           }
         },
+        "TO3": {
+          "type": "parameter",
+          "units": "1",
+          "description": "Total column ozone (Dobson units; declared dimensionless here). 1-hourly time-averaged 2D field. Sourced from GEOSFP_A1.TO3. Read by the column Fast-JX component (FJColumn.F_TO3).",
+          "update": {
+            "kind": "data",
+            "source": "GEOSFP_A1",
+            "from": {
+              "file_variable": "TO3",
+              "description": "Total column ozone (Dobsons). Time-averaged over 1-hour interval."
+            }
+          }
+        },
         "PRECTOT": {
           "type": "parameter",
           "units": "kg/m^2/s",
