@@ -80,4 +80,18 @@ January and July only). The runner refuses such a model file when its month is n
   and 0.78 s (day) per step of 5.8 s and 9.3 s; the chemistry part builds in 155 s against 53 s with the table;
   peak memory 84 GB against 26-29 GB. One day on that box (another node): 3,859 s against 3,798 s with the table,
   photolysis 1.10 s per step, peak memory 81 GB against 28 GB.
-- Not checked yet: the gradient driver on this code line; GEOS-Chem's own photolysis rates at this resolution.
+
+## What was checked (14 December 2026)
+
+- Against the photolysis rates GEOS-Chem saved (GEOS-Chem Classic 14.7.1, 2 July 2016, 0.5 x 0.625, 4,794 columns
+  matched cell by cell, 24 hourly instants, clouds included, daylight, surface; ours / GEOS-Chem in the median,
+  R2 in brackets): NO2 1.01 (0.985) against 1.27 (0.750) with the table; H2O2 1.04, CH2O 1.02, CH3OOH 1.03
+  (0.990 each) against 1.43, 1.40, 1.38; O3 -> O(1D) 1.14 (0.978) against 1.66 (0.845). One day only; the excess of
+  O3 -> O(1D) is not explained.
+- The gradient driver of `reseact.esm` (`run_reseact_adjoint.jl`, branch `column-fastjx`), box 6 x 6 x 30, three
+  steps: finite differences agree with the backward sweep to 1.1e-9 to 1.6e-9; one process and two chemistry
+  workers agree to 1e-13. The 18 layer fluxes are inputs there: no derivative is formed through the component.
+- Memory at 0.5 x 0.625: the built component holds 58.5 GB, 12.2 MB per column: 38 GB of stored intermediate
+  fields of the column solve and about 20 GB of integer index tables (the chemistry part holds 61.7 GB against
+  2.8 GB with the table).
+- Not checked yet: a winter day and more summer days against GEOS-Chem; the gradient driver at 0.5 x 0.625.
