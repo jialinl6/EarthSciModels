@@ -43357,7 +43357,9 @@
                     "default": 0
                 },
                 "H2O": {
-                    "default": 18400000
+                    "constant": true,
+                    "default": 18400000,
+                    "description": "Water vapour, a reservoir: held at its value (the default, or what a coupling feeds it, e.g. the weather's humidity) and given no ODE. GasChem.jl declares it isconstantspecies and drives it from GEOS-FP; GEOS-Chem sets it from the meteorology every chemistry step (GeosCore/fullchem_mod.F90: H2O = AVGW x NUMDEN)."
                 },
                 "AROMRO2": {
                     "default": 0
