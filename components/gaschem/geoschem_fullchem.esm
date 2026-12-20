@@ -484,6 +484,274 @@
                             "variable": "CH2O"
                         }
                     ]
+                },
+                {
+                    "id": "het_uptake_N2O5",
+                    "description": "N2O5 hydrolysis on aerosol, N2O5 -> 2 HNO3 (GEOS-Chem: N2O5 uptake) alone, against its closed-form solution: N2O5(t) = 1 exp(-k t); HNO3(t) = 2 (1 - exp(-k t)), k = k_het_N2O5 = 0.1 1/s. Night (every j = 0), T = 220 K, P = 101325 Pa (num_density = P/(R T)); the reactive species that default to non-zero are set to 0, so every other loss of N2O5 is below 1e-4 of k (thermal decomposition of N2O5 at 220 K, HO2 self-reaction at 1e-06 ppb).",
+                    "initial_conditions": {
+                        "N2O5": 1.0,
+                        "NO": 0.0,
+                        "NO2": 0.0,
+                        "NO3": 0.0,
+                        "O1D": 0.0,
+                        "N": 0.0,
+                        "O3": 0.0,
+                        "OH": 0.0,
+                        "HO2": 0.0,
+                        "H2O2": 0.0,
+                        "CH2O": 0.0,
+                        "MO2": 0.0,
+                        "MP": 0.0,
+                        "HNO2": 0.0,
+                        "HNO3": 0.0,
+                        "HNO4": 0.0,
+                        "ISOPNOO1": 0.0
+                    },
+                    "parameter_overrides": {
+                        "T": 220.0,
+                        "num_density": 55.39361988501916,
+                        "k_het_N2O5": 0.1
+                    },
+                    "time_span": {
+                        "start": 0.0,
+                        "end": 20.0
+                    },
+                    "tolerance": {
+                        "rel": 0.001
+                    },
+                    "assertions": [
+                        {
+                            "expected": 0.6065306597126334,
+                            "time": 5.0,
+                            "variable": "N2O5"
+                        },
+                        {
+                            "expected": 0.36787944117144233,
+                            "time": 10.0,
+                            "variable": "N2O5"
+                        },
+                        {
+                            "expected": 0.1353352832366127,
+                            "time": 20.0,
+                            "variable": "N2O5"
+                        },
+                        {
+                            "expected": 0.7869386805747332,
+                            "time": 5.0,
+                            "variable": "HNO3"
+                        },
+                        {
+                            "expected": 1.2642411176571153,
+                            "time": 10.0,
+                            "variable": "HNO3"
+                        },
+                        {
+                            "expected": 1.7293294335267746,
+                            "time": 20.0,
+                            "variable": "HNO3"
+                        }
+                    ]
+                },
+                {
+                    "id": "het_uptake_HO2",
+                    "description": "HO2 uptake on aerosol, HO2 -> H2O, written as a pure sink (GEOS-Chem: HO2uptk1stOrd) alone, against its closed-form solution: HO2(t) = 1e-06 exp(-k t), k = k_het_HO2 = 0.1 1/s. Night (every j = 0), T = 220 K, P = 101325 Pa (num_density = P/(R T)); the reactive species that default to non-zero are set to 0, so every other loss of HO2 is below 1e-4 of k (thermal decomposition of N2O5 at 220 K, HO2 self-reaction at 1e-06 ppb).",
+                    "initial_conditions": {
+                        "N2O5": 0.0,
+                        "NO": 0.0,
+                        "NO2": 0.0,
+                        "NO3": 0.0,
+                        "O1D": 0.0,
+                        "N": 0.0,
+                        "O3": 0.0,
+                        "OH": 0.0,
+                        "HO2": 1e-06,
+                        "H2O2": 0.0,
+                        "CH2O": 0.0,
+                        "MO2": 0.0,
+                        "MP": 0.0,
+                        "HNO2": 0.0,
+                        "HNO3": 0.0,
+                        "HNO4": 0.0,
+                        "ISOPNOO1": 0.0
+                    },
+                    "parameter_overrides": {
+                        "T": 220.0,
+                        "num_density": 55.39361988501916,
+                        "k_het_HO2": 0.1
+                    },
+                    "time_span": {
+                        "start": 0.0,
+                        "end": 20.0
+                    },
+                    "tolerance": {
+                        "rel": 0.001
+                    },
+                    "assertions": [
+                        {
+                            "expected": 6.065306597126334e-07,
+                            "time": 5.0,
+                            "variable": "HO2"
+                        },
+                        {
+                            "expected": 3.678794411714423e-07,
+                            "time": 10.0,
+                            "variable": "HO2"
+                        },
+                        {
+                            "expected": 1.353352832366127e-07,
+                            "time": 20.0,
+                            "variable": "HO2"
+                        }
+                    ]
+                },
+                {
+                    "id": "het_uptake_NO2",
+                    "description": "NO2 uptake on aerosol, NO2 -> 0.5 HNO3 + 0.5 HNO2 (GEOS-Chem: NO2uptk1stOrdAndCloud) alone, against its closed-form solution: NO2(t) = 1 exp(-k t); HNO3(t) = 0.5 (1 - exp(-k t)); HNO2(t) = 0.5 (1 - exp(-k t)), k = k_het_NO2 = 0.1 1/s. Night (every j = 0), T = 220 K, P = 101325 Pa (num_density = P/(R T)); the reactive species that default to non-zero are set to 0, so every other loss of NO2 is below 1e-4 of k (thermal decomposition of N2O5 at 220 K, HO2 self-reaction at 1e-06 ppb).",
+                    "initial_conditions": {
+                        "N2O5": 0.0,
+                        "NO": 0.0,
+                        "NO2": 1.0,
+                        "NO3": 0.0,
+                        "O1D": 0.0,
+                        "N": 0.0,
+                        "O3": 0.0,
+                        "OH": 0.0,
+                        "HO2": 0.0,
+                        "H2O2": 0.0,
+                        "CH2O": 0.0,
+                        "MO2": 0.0,
+                        "MP": 0.0,
+                        "HNO2": 0.0,
+                        "HNO3": 0.0,
+                        "HNO4": 0.0,
+                        "ISOPNOO1": 0.0
+                    },
+                    "parameter_overrides": {
+                        "T": 220.0,
+                        "num_density": 55.39361988501916,
+                        "k_het_NO2": 0.1
+                    },
+                    "time_span": {
+                        "start": 0.0,
+                        "end": 20.0
+                    },
+                    "tolerance": {
+                        "rel": 0.001
+                    },
+                    "assertions": [
+                        {
+                            "expected": 0.6065306597126334,
+                            "time": 5.0,
+                            "variable": "NO2"
+                        },
+                        {
+                            "expected": 0.36787944117144233,
+                            "time": 10.0,
+                            "variable": "NO2"
+                        },
+                        {
+                            "expected": 0.1353352832366127,
+                            "time": 20.0,
+                            "variable": "NO2"
+                        },
+                        {
+                            "expected": 0.1967346701436833,
+                            "time": 5.0,
+                            "variable": "HNO3"
+                        },
+                        {
+                            "expected": 0.31606027941427883,
+                            "time": 10.0,
+                            "variable": "HNO3"
+                        },
+                        {
+                            "expected": 0.43233235838169365,
+                            "time": 20.0,
+                            "variable": "HNO3"
+                        },
+                        {
+                            "expected": 0.1967346701436833,
+                            "time": 5.0,
+                            "variable": "HNO2"
+                        },
+                        {
+                            "expected": 0.31606027941427883,
+                            "time": 10.0,
+                            "variable": "HNO2"
+                        },
+                        {
+                            "expected": 0.43233235838169365,
+                            "time": 20.0,
+                            "variable": "HNO2"
+                        }
+                    ]
+                },
+                {
+                    "id": "het_uptake_NO3",
+                    "description": "NO3 uptake on aerosol, NO3 -> HNO3 (GEOS-Chem: NO3uptk1stOrdAndCloud) alone, against its closed-form solution: NO3(t) = 1 exp(-k t); HNO3(t) = 1 (1 - exp(-k t)), k = k_het_NO3 = 0.1 1/s. Night (every j = 0), T = 220 K, P = 101325 Pa (num_density = P/(R T)); the reactive species that default to non-zero are set to 0, so every other loss of NO3 is below 1e-4 of k (thermal decomposition of N2O5 at 220 K, HO2 self-reaction at 1e-06 ppb).",
+                    "initial_conditions": {
+                        "N2O5": 0.0,
+                        "NO": 0.0,
+                        "NO2": 0.0,
+                        "NO3": 1.0,
+                        "O1D": 0.0,
+                        "N": 0.0,
+                        "O3": 0.0,
+                        "OH": 0.0,
+                        "HO2": 0.0,
+                        "H2O2": 0.0,
+                        "CH2O": 0.0,
+                        "MO2": 0.0,
+                        "MP": 0.0,
+                        "HNO2": 0.0,
+                        "HNO3": 0.0,
+                        "HNO4": 0.0,
+                        "ISOPNOO1": 0.0
+                    },
+                    "parameter_overrides": {
+                        "T": 220.0,
+                        "num_density": 55.39361988501916,
+                        "k_het_NO3": 0.1
+                    },
+                    "time_span": {
+                        "start": 0.0,
+                        "end": 20.0
+                    },
+                    "tolerance": {
+                        "rel": 0.001
+                    },
+                    "assertions": [
+                        {
+                            "expected": 0.6065306597126334,
+                            "time": 5.0,
+                            "variable": "NO3"
+                        },
+                        {
+                            "expected": 0.36787944117144233,
+                            "time": 10.0,
+                            "variable": "NO3"
+                        },
+                        {
+                            "expected": 0.1353352832366127,
+                            "time": 20.0,
+                            "variable": "NO3"
+                        },
+                        {
+                            "expected": 0.3934693402873666,
+                            "time": 5.0,
+                            "variable": "HNO3"
+                        },
+                        {
+                            "expected": 0.6321205588285577,
+                            "time": 10.0,
+                            "variable": "HNO3"
+                        },
+                        {
+                            "expected": 0.8646647167633873,
+                            "time": 20.0,
+                            "variable": "HNO3"
+                        }
+                    ]
                 }
             ],
             "parameters": {
@@ -1002,6 +1270,22 @@
                 },
                 "j_84": {
                     "default": 0
+                },
+                "k_het_N2O5": {
+                    "default": 0,
+                    "description": "First-order uptake rate (1/s) of N2O5 hydrolysis on aerosol, N2O5 -> 2 HNO3 (GEOS-Chem: N2O5 uptake). Default 0: the reaction is off unless a coupling feeds it (e.g. k = S c_bar gamma / 4 from an aerosol surface area S)."
+                },
+                "k_het_HO2": {
+                    "default": 0,
+                    "description": "First-order uptake rate (1/s) of HO2 uptake on aerosol, HO2 -> H2O, written as a pure sink (GEOS-Chem: HO2uptk1stOrd). Default 0: the reaction is off unless a coupling feeds it (e.g. k = S c_bar gamma / 4 from an aerosol surface area S)."
+                },
+                "k_het_NO2": {
+                    "default": 0,
+                    "description": "First-order uptake rate (1/s) of NO2 uptake on aerosol, NO2 -> 0.5 HNO3 + 0.5 HNO2 (GEOS-Chem: NO2uptk1stOrdAndCloud). Default 0: the reaction is off unless a coupling feeds it (e.g. k = S c_bar gamma / 4 from an aerosol surface area S)."
+                },
+                "k_het_NO3": {
+                    "default": 0,
+                    "description": "First-order uptake rate (1/s) of NO3 uptake on aerosol, NO3 -> HNO3 (GEOS-Chem: NO3uptk1stOrdAndCloud). Default 0: the reaction is off unless a coupling feeds it (e.g. k = S c_bar gamma / 4 from an aerosol surface area S)."
                 }
             },
             "reference": {
@@ -43050,6 +43334,69 @@
                             "species": "AROMP4"
                         }
                     ]
+                },
+                {
+                    "substrates": [
+                        {
+                            "stoichiometry": 1,
+                            "species": "N2O5"
+                        }
+                    ],
+                    "id": "R820",
+                    "rate": "k_het_N2O5",
+                    "products": [
+                        {
+                            "stoichiometry": 2,
+                            "species": "HNO3"
+                        }
+                    ]
+                },
+                {
+                    "substrates": [
+                        {
+                            "stoichiometry": 1,
+                            "species": "HO2"
+                        }
+                    ],
+                    "id": "R821",
+                    "rate": "k_het_HO2",
+                    "products": null
+                },
+                {
+                    "substrates": [
+                        {
+                            "stoichiometry": 1,
+                            "species": "NO2"
+                        }
+                    ],
+                    "id": "R822",
+                    "rate": "k_het_NO2",
+                    "products": [
+                        {
+                            "stoichiometry": 0.5,
+                            "species": "HNO3"
+                        },
+                        {
+                            "stoichiometry": 0.5,
+                            "species": "HNO2"
+                        }
+                    ]
+                },
+                {
+                    "substrates": [
+                        {
+                            "stoichiometry": 1,
+                            "species": "NO3"
+                        }
+                    ],
+                    "id": "R823",
+                    "rate": "k_het_NO3",
+                    "products": [
+                        {
+                            "stoichiometry": 1,
+                            "species": "HNO3"
+                        }
+                    ]
                 }
             ],
             "species": {
@@ -45386,7 +45733,7 @@
     "esm": "1.0.0",
     "metadata": {
         "name": "GEOSChemGasPhase",
-        "description": "GEOS-Chem fullchem gas-phase mechanism (~819 reactions, ~272 species). Migrated from GasChem.jl GEOSChemGasPhase via mtk2esm with sub-system rate-law inlining.",
+        "description": "GEOS-Chem fullchem gas-phase mechanism (~819 reactions, ~272 species). Migrated from GasChem.jl GEOSChemGasPhase via mtk2esm with sub-system rate-law inlining. Plus four first-order aerosol uptake reactions (N2O5, HO2, NO2, NO3; rate inputs k_het_*, default 0), as GEOS-Chem's heterogeneous chemistry writes them.",
         "authors": [
             "EarthSciML authors and contributors"
         ]
