@@ -65743,6 +65743,989 @@
        "expected": 1.2727254976617044e-06
       }
      ]
+    },
+    {
+     "id": "fullchem_rates_may_midlat_local_noon_1",
+     "description": "Part 1 of 9 of the GEOS-Chem photolysis rates j_gc<id> (here ids 1 to 19; 0 for the ids not fed), at the conditions of test may_midlat_local_noon, against values computed from the reference package's own Julia code, not from this file: band fluxes from GasChemMTK.jl@37792b29 (version 0.11.3) (its tropospheric flux table, cosSZA and solar flux factor); j_<name> = j_mean_<name>(T, or P/100 hPa for the pressure-axis sets, fluxes) with the cross sections, quantum yields and j_mean of GasChemMTK.jl@37792b29 (version 0.11.3); j_gc<id> = the right-hand side of c.j_<id> in its fastjx_couplings.jl. Split into 9 tests of at most 18 rates so that no test is larger than the base tests (the Julia runner's memory grows with the variables one test asserts).",
+     "parameter_overrides": {
+      "t_ref": 1462060800.0,
+      "lat": 40.0,
+      "long": -97.0,
+      "T": 298.0,
+      "P": 101325.0,
+      "H2O": 450.0
+     },
+     "time_span": {
+      "start": 0.0,
+      "end": 64800.0
+     },
+     "tolerance": {
+      "rel": 1e-06,
+      "abs": 1e-22
+     },
+     "assertions": [
+      {
+       "variable": "j_gc1",
+       "time": 64800.0,
+       "expected": 4.4428526683553415e-18
+      },
+      {
+       "variable": "j_gc2",
+       "time": 64800.0,
+       "expected": 0.0005181978008947508
+      },
+      {
+       "variable": "j_gc3",
+       "time": 64800.0,
+       "expected": 3.816565499986451e-05
+      },
+      {
+       "variable": "j_gc6",
+       "time": 64800.0,
+       "expected": 1.1391245253804722e-25
+      },
+      {
+       "variable": "j_gc7",
+       "time": 64800.0,
+       "expected": 3.749319988487168e-05
+      },
+      {
+       "variable": "j_gc8",
+       "time": 64800.0,
+       "expected": 5.6519227179408774e-05
+      },
+      {
+       "variable": "j_gc9",
+       "time": 64800.0,
+       "expected": 7.998968904941881e-06
+      },
+      {
+       "variable": "j_gc10",
+       "time": 64800.0,
+       "expected": 6.054633263294761e-06
+      },
+      {
+       "variable": "j_gc11",
+       "time": 64800.0,
+       "expected": 0.01022206778323815
+      },
+      {
+       "variable": "j_gc12",
+       "time": 64800.0,
+       "expected": 0.19502404490639777
+      },
+      {
+       "variable": "j_gc13",
+       "time": 64800.0,
+       "expected": 0.02509338726786608
+      },
+      {
+       "variable": "j_gc14",
+       "time": 64800.0,
+       "expected": 5.057340115927442e-05
+      },
+      {
+       "variable": "j_gc15",
+       "time": 64800.0,
+       "expected": 0.0016576113412161602
+      },
+      {
+       "variable": "j_gc16",
+       "time": 64800.0,
+       "expected": 7.183349682340722e-07
+      },
+      {
+       "variable": "j_gc17",
+       "time": 64800.0,
+       "expected": 9.70707767550045e-07
+      },
+      {
+       "variable": "j_gc18",
+       "time": 64800.0,
+       "expected": 1.8443447583450855e-05
+      },
+      {
+       "variable": "j_gc19",
+       "time": 64800.0,
+       "expected": 4.538344706734358e-05
+      }
+     ]
+    },
+    {
+     "id": "fullchem_rates_may_midlat_local_noon_2",
+     "description": "Part 2 of 9 of the GEOS-Chem photolysis rates j_gc<id> (here ids 20 to 37; 0 for the ids not fed), at the conditions of test may_midlat_local_noon, against values computed from the reference package's own Julia code, not from this file: band fluxes from GasChemMTK.jl@37792b29 (version 0.11.3) (its tropospheric flux table, cosSZA and solar flux factor); j_<name> = j_mean_<name>(T, or P/100 hPa for the pressure-axis sets, fluxes) with the cross sections, quantum yields and j_mean of GasChemMTK.jl@37792b29 (version 0.11.3); j_gc<id> = the right-hand side of c.j_<id> in its fastjx_couplings.jl. Split into 9 tests of at most 18 rates so that no test is larger than the base tests (the Julia runner's memory grows with the variables one test asserts).",
+     "parameter_overrides": {
+      "t_ref": 1462060800.0,
+      "lat": 40.0,
+      "long": -97.0,
+      "T": 298.0,
+      "P": 101325.0,
+      "H2O": 450.0
+     },
+     "time_span": {
+      "start": 0.0,
+      "end": 64800.0
+     },
+     "tolerance": {
+      "rel": 1e-06,
+      "abs": 1e-22
+     },
+     "assertions": [
+      {
+       "variable": "j_gc20",
+       "time": 64800.0,
+       "expected": 9.207185010183116e-06
+      },
+      {
+       "variable": "j_gc21",
+       "time": 64800.0,
+       "expected": 0.00042203266665530634
+      },
+      {
+       "variable": "j_gc22",
+       "time": 64800.0,
+       "expected": 0.0025471445380586934
+      },
+      {
+       "variable": "j_gc23",
+       "time": 64800.0,
+       "expected": 0.03583271179658492
+      },
+      {
+       "variable": "j_gc24",
+       "time": 64800.0,
+       "expected": 0.00030135683728872427
+      },
+      {
+       "variable": "j_gc25",
+       "time": 64800.0,
+       "expected": 0.08944309159640444
+      },
+      {
+       "variable": "j_gc26",
+       "time": 64800.0,
+       "expected": 0.0020064273266676316
+      },
+      {
+       "variable": "j_gc27",
+       "time": 64800.0,
+       "expected": 0.00020443121406196627
+      },
+      {
+       "variable": "j_gc28",
+       "time": 64800.0,
+       "expected": 0.04163409949646027
+      },
+      {
+       "variable": "j_gc29",
+       "time": 64800.0,
+       "expected": 0.0012877193511974065
+      },
+      {
+       "variable": "j_gc30",
+       "time": 64800.0,
+       "expected": 0.00022724459138777762
+      },
+      {
+       "variable": "j_gc31",
+       "time": 64800.0,
+       "expected": 0.007022365297147038
+      },
+      {
+       "variable": "j_gc32",
+       "time": 64800.0,
+       "expected": 0.00240526652341731
+      },
+      {
+       "variable": "j_gc33",
+       "time": 64800.0,
+       "expected": 0.011519997422828495
+      },
+      {
+       "variable": "j_gc34",
+       "time": 64800.0,
+       "expected": 5.682667453199684e-12
+      },
+      {
+       "variable": "j_gc36",
+       "time": 64800.0,
+       "expected": 1.239468038780454e-15
+      },
+      {
+       "variable": "j_gc37",
+       "time": 64800.0,
+       "expected": 3.163525138028318e-14
+      }
+     ]
+    },
+    {
+     "id": "fullchem_rates_may_midlat_local_noon_3",
+     "description": "Part 3 of 9 of the GEOS-Chem photolysis rates j_gc<id> (here ids 38 to 56; 0 for the ids not fed), at the conditions of test may_midlat_local_noon, against values computed from the reference package's own Julia code, not from this file: band fluxes from GasChemMTK.jl@37792b29 (version 0.11.3) (its tropospheric flux table, cosSZA and solar flux factor); j_<name> = j_mean_<name>(T, or P/100 hPa for the pressure-axis sets, fluxes) with the cross sections, quantum yields and j_mean of GasChemMTK.jl@37792b29 (version 0.11.3); j_gc<id> = the right-hand side of c.j_<id> in its fastjx_couplings.jl. Split into 9 tests of at most 18 rates so that no test is larger than the base tests (the Julia runner's memory grows with the variables one test asserts).",
+     "parameter_overrides": {
+      "t_ref": 1462060800.0,
+      "lat": 40.0,
+      "long": -97.0,
+      "T": 298.0,
+      "P": 101325.0,
+      "H2O": 450.0
+     },
+     "time_span": {
+      "start": 0.0,
+      "end": 64800.0
+     },
+     "tolerance": {
+      "rel": 1e-06,
+      "abs": 1e-22
+     },
+     "assertions": [
+      {
+       "variable": "j_gc38",
+       "time": 64800.0,
+       "expected": 8.712193141378761e-16
+      },
+      {
+       "variable": "j_gc39",
+       "time": 64800.0,
+       "expected": 2.8534176961736307e-15
+      },
+      {
+       "variable": "j_gc40",
+       "time": 64800.0,
+       "expected": 1.6994226867413556e-16
+      },
+      {
+       "variable": "j_gc41",
+       "time": 64800.0,
+       "expected": 1.4399124349807213e-17
+      },
+      {
+       "variable": "j_gc42",
+       "time": 64800.0,
+       "expected": 1.9734615905593946e-13
+      },
+      {
+       "variable": "j_gc43",
+       "time": 64800.0,
+       "expected": 2.9975017625972745e-16
+      },
+      {
+       "variable": "j_gc44",
+       "time": 64800.0,
+       "expected": 5.880880962753597e-14
+      },
+      {
+       "variable": "j_gc45",
+       "time": 64800.0,
+       "expected": 2.5294069077550596e-15
+      },
+      {
+       "variable": "j_gc46",
+       "time": 64800.0,
+       "expected": 7.098158200084258e-18
+      },
+      {
+       "variable": "j_gc47",
+       "time": 64800.0,
+       "expected": 3.3744267637479484e-15
+      },
+      {
+       "variable": "j_gc48",
+       "time": 64800.0,
+       "expected": 3.330148318076808e-15
+      },
+      {
+       "variable": "j_gc49",
+       "time": 64800.0,
+       "expected": 2.1025933691321902e-17
+      },
+      {
+       "variable": "j_gc50",
+       "time": 64800.0,
+       "expected": 5.455984951781376e-13
+      },
+      {
+       "variable": "j_gc51",
+       "time": 64800.0,
+       "expected": 5.6103929224005835e-09
+      },
+      {
+       "variable": "j_gc53",
+       "time": 64800.0,
+       "expected": 3.239266127472099e-12
+      },
+      {
+       "variable": "j_gc54",
+       "time": 64800.0,
+       "expected": 3.427847575721319e-09
+      },
+      {
+       "variable": "j_gc55",
+       "time": 64800.0,
+       "expected": 2.6740878755785077e-09
+      },
+      {
+       "variable": "j_gc56",
+       "time": 64800.0,
+       "expected": 1.3884517081233073e-06
+      }
+     ]
+    },
+    {
+     "id": "fullchem_rates_may_midlat_local_noon_4",
+     "description": "Part 4 of 9 of the GEOS-Chem photolysis rates j_gc<id> (here ids 59 to 77; 0 for the ids not fed), at the conditions of test may_midlat_local_noon, against values computed from the reference package's own Julia code, not from this file: band fluxes from GasChemMTK.jl@37792b29 (version 0.11.3) (its tropospheric flux table, cosSZA and solar flux factor); j_<name> = j_mean_<name>(T, or P/100 hPa for the pressure-axis sets, fluxes) with the cross sections, quantum yields and j_mean of GasChemMTK.jl@37792b29 (version 0.11.3); j_gc<id> = the right-hand side of c.j_<id> in its fastjx_couplings.jl. Split into 9 tests of at most 18 rates so that no test is larger than the base tests (the Julia runner's memory grows with the variables one test asserts).",
+     "parameter_overrides": {
+      "t_ref": 1462060800.0,
+      "lat": 40.0,
+      "long": -97.0,
+      "T": 298.0,
+      "P": 101325.0,
+      "H2O": 450.0
+     },
+     "time_span": {
+      "start": 0.0,
+      "end": 64800.0
+     },
+     "tolerance": {
+      "rel": 1e-06,
+      "abs": 1e-22
+     },
+     "assertions": [
+      {
+       "variable": "j_gc59",
+       "time": 64800.0,
+       "expected": 8.615636139331114e-07
+      },
+      {
+       "variable": "j_gc61",
+       "time": 64800.0,
+       "expected": 4.368729361703942e-06
+      },
+      {
+       "variable": "j_gc62",
+       "time": 64800.0,
+       "expected": 0.0
+      },
+      {
+       "variable": "j_gc63",
+       "time": 64800.0,
+       "expected": 2.8384883780624107e-06
+      },
+      {
+       "variable": "j_gc64",
+       "time": 64800.0,
+       "expected": 9.461627926874703e-07
+      },
+      {
+       "variable": "j_gc65",
+       "time": 64800.0,
+       "expected": 9.461627926874703e-07
+      },
+      {
+       "variable": "j_gc66",
+       "time": 64800.0,
+       "expected": 1.6841171311131637e-06
+      },
+      {
+       "variable": "j_gc68",
+       "time": 64800.0,
+       "expected": 1.2563459900533805e-05
+      },
+      {
+       "variable": "j_gc69",
+       "time": 64800.0,
+       "expected": 4.435896890720258e-06
+      },
+      {
+       "variable": "j_gc70",
+       "time": 64800.0,
+       "expected": 5.021089568583133e-05
+      },
+      {
+       "variable": "j_gc71",
+       "time": 64800.0,
+       "expected": 0.00019363667467212658
+      },
+      {
+       "variable": "j_gc72",
+       "time": 64800.0,
+       "expected": 8.14454359051723e-05
+      },
+      {
+       "variable": "j_gc73",
+       "time": 64800.0,
+       "expected": 1.8582750886164336e-05
+      },
+      {
+       "variable": "j_gc74",
+       "time": 64800.0,
+       "expected": 3.3380045048277746e-05
+      },
+      {
+       "variable": "j_gc75",
+       "time": 64800.0,
+       "expected": 2.2503589628767567e-06
+      },
+      {
+       "variable": "j_gc76",
+       "time": 64800.0,
+       "expected": 4.87269950154752e-07
+      },
+      {
+       "variable": "j_gc77",
+       "time": 64800.0,
+       "expected": 2.8340808876090634e-07
+      }
+     ]
+    },
+    {
+     "id": "fullchem_rates_may_midlat_local_noon_5",
+     "description": "Part 5 of 9 of the GEOS-Chem photolysis rates j_gc<id> (here ids 78 to 95; 0 for the ids not fed), at the conditions of test may_midlat_local_noon, against values computed from the reference package's own Julia code, not from this file: band fluxes from GasChemMTK.jl@37792b29 (version 0.11.3) (its tropospheric flux table, cosSZA and solar flux factor); j_<name> = j_mean_<name>(T, or P/100 hPa for the pressure-axis sets, fluxes) with the cross sections, quantum yields and j_mean of GasChemMTK.jl@37792b29 (version 0.11.3); j_gc<id> = the right-hand side of c.j_<id> in its fastjx_couplings.jl. Split into 9 tests of at most 18 rates so that no test is larger than the base tests (the Julia runner's memory grows with the variables one test asserts).",
+     "parameter_overrides": {
+      "t_ref": 1462060800.0,
+      "lat": 40.0,
+      "long": -97.0,
+      "T": 298.0,
+      "P": 101325.0,
+      "H2O": 450.0
+     },
+     "time_span": {
+      "start": 0.0,
+      "end": 64800.0
+     },
+     "tolerance": {
+      "rel": 1e-06,
+      "abs": 1e-22
+     },
+     "assertions": [
+      {
+       "variable": "j_gc78",
+       "time": 64800.0,
+       "expected": 5.070009044901435e-06
+      },
+      {
+       "variable": "j_gc79",
+       "time": 64800.0,
+       "expected": 6.054633263294761e-06
+      },
+      {
+       "variable": "j_gc80",
+       "time": 64800.0,
+       "expected": 3.0273166316473806e-06
+      },
+      {
+       "variable": "j_gc81",
+       "time": 64800.0,
+       "expected": 6.054633263294761e-06
+      },
+      {
+       "variable": "j_gc82",
+       "time": 64800.0,
+       "expected": 6.054633263294761e-06
+      },
+      {
+       "variable": "j_gc83",
+       "time": 64800.0,
+       "expected": 6.054633263294761e-06
+      },
+      {
+       "variable": "j_gc84",
+       "time": 64800.0,
+       "expected": 6.054633263294761e-06
+      },
+      {
+       "variable": "j_gc85",
+       "time": 64800.0,
+       "expected": 6.054633263294761e-06
+      },
+      {
+       "variable": "j_gc86",
+       "time": 64800.0,
+       "expected": 4.238243294729423e-06
+      },
+      {
+       "variable": "j_gc87",
+       "time": 64800.0,
+       "expected": 5.646012453387111e-05
+      },
+      {
+       "variable": "j_gc88",
+       "time": 64800.0,
+       "expected": 0.00019363667467212658
+      },
+      {
+       "variable": "j_gc89",
+       "time": 64800.0,
+       "expected": 3.7549103303526184e-05
+      },
+      {
+       "variable": "j_gc90",
+       "time": 64800.0,
+       "expected": 0.00019363667467212658
+      },
+      {
+       "variable": "j_gc91",
+       "time": 64800.0,
+       "expected": 5.021089568583133e-05
+      },
+      {
+       "variable": "j_gc92",
+       "time": 64800.0,
+       "expected": 6.054633263294761e-06
+      },
+      {
+       "variable": "j_gc93",
+       "time": 64800.0,
+       "expected": 5.646012453387111e-05
+      },
+      {
+       "variable": "j_gc94",
+       "time": 64800.0,
+       "expected": 0.0003123135024296113
+      },
+      {
+       "variable": "j_gc95",
+       "time": 64800.0,
+       "expected": 5.646012453387111e-05
+      }
+     ]
+    },
+    {
+     "id": "fullchem_rates_may_midlat_local_noon_6",
+     "description": "Part 6 of 9 of the GEOS-Chem photolysis rates j_gc<id> (here ids 96 to 113; 0 for the ids not fed), at the conditions of test may_midlat_local_noon, against values computed from the reference package's own Julia code, not from this file: band fluxes from GasChemMTK.jl@37792b29 (version 0.11.3) (its tropospheric flux table, cosSZA and solar flux factor); j_<name> = j_mean_<name>(T, or P/100 hPa for the pressure-axis sets, fluxes) with the cross sections, quantum yields and j_mean of GasChemMTK.jl@37792b29 (version 0.11.3); j_gc<id> = the right-hand side of c.j_<id> in its fastjx_couplings.jl. Split into 9 tests of at most 18 rates so that no test is larger than the base tests (the Julia runner's memory grows with the variables one test asserts).",
+     "parameter_overrides": {
+      "t_ref": 1462060800.0,
+      "lat": 40.0,
+      "long": -97.0,
+      "T": 298.0,
+      "P": 101325.0,
+      "H2O": 450.0
+     },
+     "time_span": {
+      "start": 0.0,
+      "end": 64800.0
+     },
+     "tolerance": {
+      "rel": 1e-06,
+      "abs": 1e-22
+     },
+     "assertions": [
+      {
+       "variable": "j_gc96",
+       "time": 64800.0,
+       "expected": 5.646012453387111e-05
+      },
+      {
+       "variable": "j_gc97",
+       "time": 64800.0,
+       "expected": 6.054633263294761e-06
+      },
+      {
+       "variable": "j_gc98",
+       "time": 64800.0,
+       "expected": 1.0500298632925871e-06
+      },
+      {
+       "variable": "j_gc99",
+       "time": 64800.0,
+       "expected": 6.054633263294761e-06
+      },
+      {
+       "variable": "j_gc100",
+       "time": 64800.0,
+       "expected": 6.419851977827798e-08
+      },
+      {
+       "variable": "j_gc101",
+       "time": 64800.0,
+       "expected": 0.5517552322023697
+      },
+      {
+       "variable": "j_gc103",
+       "time": 64800.0,
+       "expected": 2.2613439841582472e-07
+      },
+      {
+       "variable": "j_gc104",
+       "time": 64800.0,
+       "expected": 4.296553569900669e-06
+      },
+      {
+       "variable": "j_gc105",
+       "time": 64800.0,
+       "expected": 7.998968904941881e-06
+      },
+      {
+       "variable": "j_gc106",
+       "time": 64800.0,
+       "expected": 0.00031130151171946465
+      },
+      {
+       "variable": "j_gc107",
+       "time": 64800.0,
+       "expected": 0.00014044791615931557
+      },
+      {
+       "variable": "j_gc108",
+       "time": 64800.0,
+       "expected": 4.905836696173707e-05
+      },
+      {
+       "variable": "j_gc109",
+       "time": 64800.0,
+       "expected": 0.0003601030012422233
+      },
+      {
+       "variable": "j_gc110",
+       "time": 64800.0,
+       "expected": 9.153940968433667e-05
+      },
+      {
+       "variable": "j_gc111",
+       "time": 64800.0,
+       "expected": 2.5350045224507176e-06
+      },
+      {
+       "variable": "j_gc112",
+       "time": 64800.0,
+       "expected": 2.5350045224507176e-06
+      },
+      {
+       "variable": "j_gc113",
+       "time": 64800.0,
+       "expected": 2.5350045224507176e-06
+      }
+     ]
+    },
+    {
+     "id": "fullchem_rates_may_midlat_local_noon_7",
+     "description": "Part 7 of 9 of the GEOS-Chem photolysis rates j_gc<id> (here ids 114 to 131; 0 for the ids not fed), at the conditions of test may_midlat_local_noon, against values computed from the reference package's own Julia code, not from this file: band fluxes from GasChemMTK.jl@37792b29 (version 0.11.3) (its tropospheric flux table, cosSZA and solar flux factor); j_<name> = j_mean_<name>(T, or P/100 hPa for the pressure-axis sets, fluxes) with the cross sections, quantum yields and j_mean of GasChemMTK.jl@37792b29 (version 0.11.3); j_gc<id> = the right-hand side of c.j_<id> in its fastjx_couplings.jl. Split into 9 tests of at most 18 rates so that no test is larger than the base tests (the Julia runner's memory grows with the variables one test asserts).",
+     "parameter_overrides": {
+      "t_ref": 1462060800.0,
+      "lat": 40.0,
+      "long": -97.0,
+      "T": 298.0,
+      "P": 101325.0,
+      "H2O": 450.0
+     },
+     "time_span": {
+      "start": 0.0,
+      "end": 64800.0
+     },
+     "tolerance": {
+      "rel": 1e-06,
+      "abs": 1e-22
+     },
+     "assertions": [
+      {
+       "variable": "j_gc114",
+       "time": 64800.0,
+       "expected": 0.20971705914361927
+      },
+      {
+       "variable": "j_gc115",
+       "time": 64800.0,
+       "expected": 0.009789551534134664
+      },
+      {
+       "variable": "j_gc116",
+       "time": 64800.0,
+       "expected": 0.2254247445731345
+      },
+      {
+       "variable": "j_gc117",
+       "time": 64800.0,
+       "expected": 0.24414127141440436
+      },
+      {
+       "variable": "j_gc118",
+       "time": 64800.0,
+       "expected": 0.03685159255004526
+      },
+      {
+       "variable": "j_gc119",
+       "time": 64800.0,
+       "expected": 0.003270852174222577
+      },
+      {
+       "variable": "j_gc120",
+       "time": 64800.0,
+       "expected": 0.010790627953264824
+      },
+      {
+       "variable": "j_gc121",
+       "time": 64800.0,
+       "expected": 0.05082733203086722
+      },
+      {
+       "variable": "j_gc122",
+       "time": 64800.0,
+       "expected": 7.343190567395576e-06
+      },
+      {
+       "variable": "j_gc123",
+       "time": 64800.0,
+       "expected": 0.009317881935793696
+      },
+      {
+       "variable": "j_gc124",
+       "time": 64800.0,
+       "expected": 0.000170033691947408
+      },
+      {
+       "variable": "j_gc125",
+       "time": 64800.0,
+       "expected": 0.0005757432426323231
+      },
+      {
+       "variable": "j_gc126",
+       "time": 64800.0,
+       "expected": 0.05082733203086722
+      },
+      {
+       "variable": "j_gc127",
+       "time": 64800.0,
+       "expected": 0.0429310211220301
+      },
+      {
+       "variable": "j_gc128",
+       "time": 64800.0,
+       "expected": 0.08778482980694592
+      },
+      {
+       "variable": "j_gc129",
+       "time": 64800.0,
+       "expected": 0.02816024293362822
+      },
+      {
+       "variable": "j_gc130",
+       "time": 64800.0,
+       "expected": 0.0
+      },
+      {
+       "variable": "j_gc131",
+       "time": 64800.0,
+       "expected": 0.0
+      }
+     ]
+    },
+    {
+     "id": "fullchem_rates_may_midlat_local_noon_8",
+     "description": "Part 8 of 9 of the GEOS-Chem photolysis rates j_gc<id> (here ids 132 to 148; 0 for the ids not fed), at the conditions of test may_midlat_local_noon, against values computed from the reference package's own Julia code, not from this file: band fluxes from GasChemMTK.jl@37792b29 (version 0.11.3) (its tropospheric flux table, cosSZA and solar flux factor); j_<name> = j_mean_<name>(T, or P/100 hPa for the pressure-axis sets, fluxes) with the cross sections, quantum yields and j_mean of GasChemMTK.jl@37792b29 (version 0.11.3); j_gc<id> = the right-hand side of c.j_<id> in its fastjx_couplings.jl. Split into 9 tests of at most 18 rates so that no test is larger than the base tests (the Julia runner's memory grows with the variables one test asserts).",
+     "parameter_overrides": {
+      "t_ref": 1462060800.0,
+      "lat": 40.0,
+      "long": -97.0,
+      "T": 298.0,
+      "P": 101325.0,
+      "H2O": 450.0
+     },
+     "time_span": {
+      "start": 0.0,
+      "end": 64800.0
+     },
+     "tolerance": {
+      "rel": 1e-06,
+      "abs": 1e-22
+     },
+     "assertions": [
+      {
+       "variable": "j_gc132",
+       "time": 64800.0,
+       "expected": 0.0
+      },
+      {
+       "variable": "j_gc133",
+       "time": 64800.0,
+       "expected": 0.0
+      },
+      {
+       "variable": "j_gc134",
+       "time": 64800.0,
+       "expected": 1.0500298632925871e-06
+      },
+      {
+       "variable": "j_gc135",
+       "time": 64800.0,
+       "expected": 1.7071458682578375e-06
+      },
+      {
+       "variable": "j_gc136",
+       "time": 64800.0,
+       "expected": 2.8341321695701157e-06
+      },
+      {
+       "variable": "j_gc137",
+       "time": 64800.0,
+       "expected": 2.0848892501724664e-06
+      },
+      {
+       "variable": "j_gc138",
+       "time": 64800.0,
+       "expected": 6.054633263294761e-06
+      },
+      {
+       "variable": "j_gc139",
+       "time": 64800.0,
+       "expected": 6.054633263294761e-06
+      },
+      {
+       "variable": "j_gc140",
+       "time": 64800.0,
+       "expected": 6.054633263294761e-06
+      },
+      {
+       "variable": "j_gc141",
+       "time": 64800.0,
+       "expected": 6.054633263294761e-06
+      },
+      {
+       "variable": "j_gc142",
+       "time": 64800.0,
+       "expected": 0.0003255854509626098
+      },
+      {
+       "variable": "j_gc143",
+       "time": 64800.0,
+       "expected": 0.0003087723718683572
+      },
+      {
+       "variable": "j_gc144",
+       "time": 64800.0,
+       "expected": 5.646012453387111e-05
+      },
+      {
+       "variable": "j_gc145",
+       "time": 64800.0,
+       "expected": 5.646012453387111e-05
+      },
+      {
+       "variable": "j_gc146",
+       "time": 64800.0,
+       "expected": 2.5350045224507176e-06
+      },
+      {
+       "variable": "j_gc147",
+       "time": 64800.0,
+       "expected": 2.5350045224507176e-06
+      },
+      {
+       "variable": "j_gc148",
+       "time": 64800.0,
+       "expected": 2.5350045224507176e-06
+      }
+     ]
+    },
+    {
+     "id": "fullchem_rates_may_midlat_local_noon_9",
+     "description": "Part 9 of 9 of the GEOS-Chem photolysis rates j_gc<id> (here ids 149 to 166; 0 for the ids not fed), at the conditions of test may_midlat_local_noon, against values computed from the reference package's own Julia code, not from this file: band fluxes from GasChemMTK.jl@37792b29 (version 0.11.3) (its tropospheric flux table, cosSZA and solar flux factor); j_<name> = j_mean_<name>(T, or P/100 hPa for the pressure-axis sets, fluxes) with the cross sections, quantum yields and j_mean of GasChemMTK.jl@37792b29 (version 0.11.3); j_gc<id> = the right-hand side of c.j_<id> in its fastjx_couplings.jl. Split into 9 tests of at most 18 rates so that no test is larger than the base tests (the Julia runner's memory grows with the variables one test asserts).",
+     "parameter_overrides": {
+      "t_ref": 1462060800.0,
+      "lat": 40.0,
+      "long": -97.0,
+      "T": 298.0,
+      "P": 101325.0,
+      "H2O": 450.0
+     },
+     "time_span": {
+      "start": 0.0,
+      "end": 64800.0
+     },
+     "tolerance": {
+      "rel": 1e-06,
+      "abs": 1e-22
+     },
+     "assertions": [
+      {
+       "variable": "j_gc149",
+       "time": 64800.0,
+       "expected": 2.5350045224507176e-06
+      },
+      {
+       "variable": "j_gc150",
+       "time": 64800.0,
+       "expected": 8.589637914870245e-06
+      },
+      {
+       "variable": "j_gc151",
+       "time": 64800.0,
+       "expected": 6.054633263294761e-06
+      },
+      {
+       "variable": "j_gc152",
+       "time": 64800.0,
+       "expected": 2.5350045224507176e-06
+      },
+      {
+       "variable": "j_gc153",
+       "time": 64800.0,
+       "expected": 5.021089568583133e-05
+      },
+      {
+       "variable": "j_gc154",
+       "time": 64800.0,
+       "expected": 6.054633263294761e-06
+      },
+      {
+       "variable": "j_gc155",
+       "time": 64800.0,
+       "expected": 1.2109266526589522e-05
+      },
+      {
+       "variable": "j_gc156",
+       "time": 64800.0,
+       "expected": 6.054633263294761e-06
+      },
+      {
+       "variable": "j_gc157",
+       "time": 64800.0,
+       "expected": 5.646012453387111e-05
+      },
+      {
+       "variable": "j_gc158",
+       "time": 64800.0,
+       "expected": 6.054633263294761e-06
+      },
+      {
+       "variable": "j_gc159",
+       "time": 64800.0,
+       "expected": 2.5350045224507176e-06
+      },
+      {
+       "variable": "j_gc160",
+       "time": 64800.0,
+       "expected": 9.153940968433667e-05
+      },
+      {
+       "variable": "j_gc161",
+       "time": 64800.0,
+       "expected": 5.021089568583133e-05
+      },
+      {
+       "variable": "j_gc162",
+       "time": 64800.0,
+       "expected": 6.054633263294761e-06
+      },
+      {
+       "variable": "j_gc163",
+       "time": 64800.0,
+       "expected": 2.557107972629626e-05
+      },
+      {
+       "variable": "j_gc164",
+       "time": 64800.0,
+       "expected": 6.054633263294761e-06
+      },
+      {
+       "variable": "j_gc165",
+       "time": 64800.0,
+       "expected": 6.054633263294761e-06
+      },
+      {
+       "variable": "j_gc166",
+       "time": 64800.0,
+       "expected": 3.7549103303526184e-05
+      }
+     ]
     }
    ],
    "analyses": [
