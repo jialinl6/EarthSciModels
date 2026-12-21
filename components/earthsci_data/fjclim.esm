@@ -1,0 +1,91 @@
+{
+ "esm": "2.0.0",
+ "metadata": {
+  "name": "FJClim",
+  "description": "Loader of the two monthly climatologies the column photolysis component (FJColumn, Cloud-J physics) reads beside the weather: the UV surface albedo and the Fast-J ozone profile shape. One file per calendar month, in fjclim/ beside this file, at the SOURCE resolution (albedo on GEOS-Chem's 2 x 2.5 global grid, ozone by 10-degree latitude band): the component averages the albedo over each model cell and picks each row's band, so the twelve files serve every model grid. Time-dependent data: the month follows the model date, so a model that mounts this loader cannot be run with another month's values. GEOS-FP itself carries neither field (it has the total ozone, which FJColumn takes from GEOSFP.TO3, and a visible-light albedo that GEOS-Chem does not use for photolysis); the two source files are GEOS-Chem's own inputs for Cloud-J.",
+  "authors": [
+   "jialinl6"
+  ],
+  "created": "2026-12-11",
+  "tags": [
+   "photolysis",
+   "climatology",
+   "monthly",
+   "uv-albedo",
+   "ozone",
+   "loader"
+  ],
+  "references": [
+   {
+    "citation": "GEOS-Chem HEMCO data directory, UVALBEDO/v2019-06/uvalbedo.geos.2x25.nc (variable UVALBD, 12 months)."
+   },
+   {
+    "citation": "GEOS-Chem CHEM_INPUTS/FastJ_201204/fastj.jv_atms_dat.nc (variable O3[month, latitude band, level])."
+   }
+  ]
+ },
+ "data_sources": {
+  "FJCLIM": {
+   "kind": "grid",
+   "source": {
+    "url_template": "file://{fjclim_dir}/fjclim.m{date:%m}.nc"
+   },
+   "temporal": {
+    "start": "2000-01-01T00:00:00Z",
+    "file_period": "P1M",
+    "frequency": "P1M",
+    "records_per_file": 1,
+    "time_variable": "time"
+   },
+   "reference": {
+    "citation": "Monthly climatologies for the column photolysis, made from GEOS-Chem's UV albedo and Fast-J ozone climatology files by components/gaschem/fastjx/column/make_fjclim_files.py."
+   },
+   "metadata": {
+    "tags": [
+     "climatology",
+     "monthly"
+    ],
+    "file_format": "netCDF classic; UVALB[time 1, lat 91, lon 144] (fraction) and O3CLIM[time 1, band 18, lev 51] (ppm), double",
+    "month_note": "A climatology: the file of a month serves every year. Time-dependent data that follow the model date ({date:%m}): one record per file, held through its month. A host should bind the two fields as time-dependent inputs, not as constants read once: as constants they make FJColumn's averaging arrays constants, and the compiler copies a constant array's whole definition into every reader (measured with reseact.esm: the chemistry part built in 1,310 s against 103 s).",
+    "grid_note": "Source resolution, no model grid: the albedo on the GEOS 2 x 2.5 global grid (half-height polar rows; the file also holds lat_edge and lon_edge), the ozone by latitude band. {fjclim_dir} is the folder fjclim/ beside this loader (the host may name another)."
+   }
+  }
+ },
+ "models": {
+  "FJClim": {
+   "reference": {
+    "notes": "The consumer declares the shape: FJColumn.F_ALBSRC [1, 91, 144] and FJColumn.F_O3SRC [1, 18, 51], the file's own dimension order."
+   },
+   "variables": {
+    "UVALB": {
+     "type": "parameter",
+     "units": "1",
+     "description": "UV surface albedo (fraction), monthly climatology on its 2 x 2.5 source grid; the month of the model date.",
+     "update": {
+      "kind": "data",
+      "source": "FJCLIM",
+      "from": {
+       "file_variable": "UVALB",
+       "description": "UVALB[time, lat 91, lon 144], fraction."
+      }
+     }
+    },
+    "O3CLIM": {
+     "type": "parameter",
+     "units": "1",
+     "description": "Fast-J ozone climatology profile (ppm; declared dimensionless here) by latitude band (18) and level (51); the month of the model date. Gives the SHAPE of the ozone profile; the column total comes from GEOSFP.TO3.",
+     "update": {
+      "kind": "data",
+      "source": "FJCLIM",
+      "from": {
+       "file_variable": "O3CLIM",
+       "description": "O3CLIM[time, band 18, lev 51], ppm."
+      }
+     }
+    }
+   },
+   "equations": [],
+   "tests": []
+  }
+ }
+}
