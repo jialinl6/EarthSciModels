@@ -486,6 +486,76 @@
                     ]
                 },
                 {
+                    "id": "zero_reactants_of_divided_rates",
+                    "description": "SO2, SALAAL and SALCAL at exactly 0 ppb. The rates of R1, R4 and R12 divide by one of them (a reactant that is consumed but does not enter the rate, a negative product in GEOS-Chem); without the guard (divide by 1 below 1e-300 ppb; the reactant itself then makes the rate 0) they are 0/0 and the whole box is not a number. The threshold is not 0 because dual numbers of value 0 and derivative 1 are neither equal to 0 nor free of ties in a comparison with 0, so a test against 0 fails under automatic differentiation. Checked by the N2O5 uptake of het_uptake_N2O5, whose closed-form solution must be unchanged: N2O5(t) = 1 exp(-k t); HNO3(t) = 2 (1 - exp(-k t)), k = 0.1 1/s.",
+                    "initial_conditions": {
+                        "N2O5": 1.0,
+                        "SO2": 0.0,
+                        "SALAAL": 0.0,
+                        "SALCAL": 0.0,
+                        "NO": 0.0,
+                        "NO2": 0.0,
+                        "NO3": 0.0,
+                        "O1D": 0.0,
+                        "N": 0.0,
+                        "O3": 0.0,
+                        "OH": 0.0,
+                        "HO2": 0.0,
+                        "H2O2": 0.0,
+                        "CH2O": 0.0,
+                        "MO2": 0.0,
+                        "MP": 0.0,
+                        "HNO2": 0.0,
+                        "HNO3": 0.0,
+                        "HNO4": 0.0,
+                        "ISOPNOO1": 0.0
+                    },
+                    "parameter_overrides": {
+                        "T": 220.0,
+                        "num_density": 55.39361988501916,
+                        "k_het_N2O5": 0.1
+                    },
+                    "time_span": {
+                        "start": 0.0,
+                        "end": 20.0
+                    },
+                    "tolerance": {
+                        "rel": 0.001
+                    },
+                    "assertions": [
+                        {
+                            "expected": 0.6065306597126334,
+                            "time": 5.0,
+                            "variable": "N2O5"
+                        },
+                        {
+                            "expected": 0.36787944117144233,
+                            "time": 10.0,
+                            "variable": "N2O5"
+                        },
+                        {
+                            "expected": 0.1353352832366127,
+                            "time": 20.0,
+                            "variable": "N2O5"
+                        },
+                        {
+                            "expected": 0.7869386805747332,
+                            "time": 5.0,
+                            "variable": "HNO3"
+                        },
+                        {
+                            "expected": 1.2642411176571153,
+                            "time": 10.0,
+                            "variable": "HNO3"
+                        },
+                        {
+                            "expected": 1.7293294335267746,
+                            "time": 20.0,
+                            "variable": "HNO3"
+                        }
+                    ]
+                },
+                {
                     "id": "het_uptake_N2O5",
                     "description": "N2O5 hydrolysis on aerosol, N2O5 -> 2 HNO3 (GEOS-Chem: N2O5 uptake) alone, against its closed-form solution: N2O5(t) = 1 exp(-k t); HNO3(t) = 2 (1 - exp(-k t)), k = k_het_N2O5 = 0.1 1/s. Night (every j = 0), T = 220 K, P = 101325 Pa (num_density = P/(R T)); the reactive species that default to non-zero are set to 0, so every other loss of N2O5 is below 1e-4 of k (thermal decomposition of N2O5 at 220 K, HO2 self-reaction at 1e-06 ppb).",
                     "initial_conditions": {
@@ -1311,7 +1381,25 @@
                     "rate": {
                         "args": [
                             "k_mt1",
-                            "SALAAL"
+                            {
+                                "args": [
+                                    {
+                                        "args": [
+                                            {
+                                                "args": [
+                                                    "SALAAL"
+                                                ],
+                                                "op": "abs"
+                                            },
+                                            1e-300
+                                        ],
+                                        "op": ">"
+                                    },
+                                    "SALAAL",
+                                    1
+                                ],
+                                "op": "ifelse"
+                            }
                         ],
                         "op": "/"
                     },
@@ -1381,7 +1469,25 @@
                     "rate": {
                         "args": [
                             "k_mt4",
-                            "SALCAL"
+                            {
+                                "args": [
+                                    {
+                                        "args": [
+                                            {
+                                                "args": [
+                                                    "SALCAL"
+                                                ],
+                                                "op": "abs"
+                                            },
+                                            1e-300
+                                        ],
+                                        "op": ">"
+                                    },
+                                    "SALCAL",
+                                    1
+                                ],
+                                "op": "ifelse"
+                            }
                         ],
                         "op": "/"
                     },
@@ -1547,7 +1653,25 @@
                     "rate": {
                         "args": [
                             "k_cld6",
-                            "SO2"
+                            {
+                                "args": [
+                                    {
+                                        "args": [
+                                            {
+                                                "args": [
+                                                    "SO2"
+                                                ],
+                                                "op": "abs"
+                                            },
+                                            1e-300
+                                        ],
+                                        "op": ">"
+                                    },
+                                    "SO2",
+                                    1
+                                ],
+                                "op": "ifelse"
+                            }
                         ],
                         "op": "/"
                     },
