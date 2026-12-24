@@ -43525,836 +43525,1111 @@
             ],
             "species": {
                 "RIPB": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "MVKOHOO": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "IHN4": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "CFC113": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "LTRO2H": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "IDHNDOO1": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "HCFC123": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "CH2I2": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "N2O5": {
+                    "units": "ppb",
                     "default": 4e-06
                 },
                 "IBr": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "XRO2": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "CHCl3": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "SALCCL": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "MONITA": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "ETP": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "NO": {
+                    "units": "ppb",
                     "default": 0.0004
                 },
                 "PYAC": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "CH4": {
+                    "units": "ppb",
                     "default": 1800
                 },
                 "C2H6": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "CHBr3": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "C2H2": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "ETNO3": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "HONIT": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "IO": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "RB3P": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "HOI": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "ISOP": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "C4HVP1": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "HPETHNL": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "ETOO": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "O1D": {
+                    "units": "ppb",
                     "default": 1e-06
                 },
                 "RIPD": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "MACR": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "LISOPNO3": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "PRN1": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "H1211": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "PRPN": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "BrO": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "Br": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "C2H4": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "MENO3": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "PAN": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "IEPOXAOO": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "H": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "MCRENOL": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "R4N1": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "HMHP": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "IEPOXD": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "NRO2": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "B3O2": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "HO2": {
+                    "units": "ppb",
                     "default": 4e-06
                 },
                 "OH": {
+                    "units": "ppb",
                     "default": 4e-06
                 },
                 "CFC115": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "HI": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "RA3P": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "MONITU": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "IDC": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "LBRO2N": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "INA": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "H2O2": {
+                    "units": "ppb",
                     "default": 4e-06
                 },
                 "CH2O": {
+                    "units": "ppb",
                     "default": 4e-06
                 },
                 "CH2Br2": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "ClOO": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "MTPA": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "BALD": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "MO2": {
+                    "units": "ppb",
                     "default": 4e-06
                 },
                 "IHPOO2": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "MACR1OO": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "CH2OO": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "HCFC22": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "BENZO": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "MVKN": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "CH2ICl": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "I2": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "CSL": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "CH3CCl3": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "I2O3": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "ICl": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "HBr": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "Cl2": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "XYLE": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "PPN": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "HNO2": {
+                    "units": "ppb",
                     "default": 4e-06
                 },
                 "BZCO3": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "SO4": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "N2O": {
+                    "units": "ppb",
                     "default": 300
                 },
                 "IHN2": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "LIMO": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "HCFC141b": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "MTPO": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "PHEN": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "RIPC": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "OTHRO2": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "ITCN": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "TOLU": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "A3O2": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "HPALD4": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "ICHOO": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "ETHP": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "BZCO3H": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "LXRO2H": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "H2O": {
+                    "units": "ppb",
                     "constant": true,
                     "default": 18400000,
                     "description": "Water vapour, a reservoir: held at its value (the default, or what a coupling feeds it, e.g. the weather's humidity) and given no ODE. GasChem.jl declares it isconstantspecies and drives it from GEOS-FP; GEOS-Chem sets it from the meteorology every chemistry step (GeosCore/fullchem_mod.F90: H2O = AVGW x NUMDEN)."
                 },
                 "AROMRO2": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "MGLY": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "MAP": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "LXRO2N": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "KO2": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "LTRO2N": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "Cl2O2": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "NPRNO3": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "IPRNO3": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "HNO3": {
+                    "units": "ppb",
                     "default": 4e-06
                 },
                 "MCROHOO": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "LNRO2N": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "BRO2": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "ALK4": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "R4N2": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "INO2B": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "C4HVP2": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "PIO2": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "O3": {
+                    "units": "ppb",
                     "default": 20
                 },
                 "BENZP": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "HPALD1": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "N": {
+                    "units": "ppb",
                     "default": 4e-11
                 },
                 "LIMO2": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "IDHNDOO2": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "O2": {
+                    "units": "ppb",
                     "constant": true,
                     "default": 210000000
                 },
                 "CO": {
+                    "units": "ppb",
                     "default": 100
                 },
                 "ICHE": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "IDHNBOO": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "I2O2": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "MCRDH": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "HCFC142b": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "PIP": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "BrCl": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "HCOOH": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "NIT": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "GLYX": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "HOCl": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "ICPDH": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "SALAAL": {
+                    "units": "ppb",
                     "default": 1e-09,
                     "description": "Held at 1e-9 rather than 0 as a denominator guard (mdl-79g): reaction R1's rate is k_mt1/SALAAL, so a 0 initial value makes the first RHS evaluation 0/0 and the whole RHS non-finite. SALAAL is also R1's own substrate, so the division cancels the mass-action factor and the term reduces to k_mt1*O3*SO2 -- the singularity is removable and any positive value collapses it. The value is inert here: SALAAL is produced by no reaction and consumed only through k_mt1..k_mt3, all of which default to 0. 1e-9 matches the seed the analyses in this file already use. Remove this default once the substrate-detection heuristic drop (mdl-79g) lands on EarthSciAST main and R1's division is gone."
                 },
                 "LNRO2H": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "RCO3": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "HMS": {
+                    "units": "ppb",
                     "default": 1e-06
                 },
                 "ClNO3": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "PP": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "NITs": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "H1301": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "ACTA": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "NAP": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "IHPNBOO": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "IHPNDOO": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "ICNOO": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "HMML": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "IHPOO3": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "CO2": {
+                    "units": "ppb",
                     "default": 355000
                 },
                 "I2O4": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "IEPOXA": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "MVKHP": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "CH3CHOO": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "ROH": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "PRPE": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "MPN": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "IHOO1": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "ICN": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "LBRO2H": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "IHN1": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "EOH": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "HPALD2": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "MCRHNB": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "MACRNO2": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "OClO": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "HPALD1OO": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "LVOC": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "HC5A": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "RIPA": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "IHPOO1": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "MACR1OOH": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "ALD2": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "CH3Cl": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "IDHDP": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "MSA": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "ATO2": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "H2402": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "HPALD3": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "ATOOH": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "IDN": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "OLND": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "NPHEN": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "C3H8": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "MCO3": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "MONITS": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "DMS": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "OIO": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "HNO4": {
+                    "units": "ppb",
                     "default": 4e-06
                 },
                 "ClO": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "IONITA": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "ITHN": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "SO4s": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "OCS": {
+                    "units": "ppb",
                     "default": 9e-06
                 },
                 "IONO2": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "ETHLN": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "RCHO": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "MCRHP": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "O": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "CFC114": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "MVK": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "INO2D": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "BZPAN": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "HPALD2OO": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "Br2": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "IDHPE": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "CCl4": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "IHN3": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "MVKHC": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "IDNOO": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "SALACL": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "MOH": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "Cl": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "CH3I": {
+                    "units": "ppb",
                     "default": 1e-11
                 },
                 "MEK": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "IEPOXBOO": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "ETO": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "MCT": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "CH2IBr": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "IEPOXB": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "MCRHN": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "MVKHCB": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "MVKPC": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "INPD": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "ACET": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "MPAN": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "INDIOL": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "HAC": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "CFC12": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "ETHN": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "BENZO2": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "CH3Br": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "MVKDH": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "TRO2": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "INPB": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "OLNN": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "SO2": {
+                    "units": "ppb",
                     "default": 1e-09,
                     "description": "Held at 1e-9 rather than 0 as a denominator guard (mdl-79g): reaction R12's rate is k_cld6/SO2, so a 0 initial value makes the first RHS evaluation 0/0 and the whole RHS non-finite. SO2 is also R12's own substrate, so the division cancels the mass-action factor and the singularity is removable -- any positive value collapses the term. Unlike the SALAAL/SALCAL guards this value is NOT inert: SO2 has live chemistry under default parameters (R167 SO2+OH, and R344/R348 with the Criegee intermediates), so it is kept as small as the guard allows rather than at a physically suggestive level. 1e-9 matches the seed the analyses in this file already use. Remove this default once the substrate-detection heuristic drop (mdl-79g) lands on EarthSciAST main and R12's division is gone."
                 },
                 "PO2": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "BrNO2": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "ISOPNOO1": {
+                    "units": "ppb",
                     "default": 0.03
                 },
                 "H2": {
+                    "units": "ppb",
                     "constant": true,
                     "default": 500
                 },
                 "R4P": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "N2": {
+                    "units": "ppb",
                     "constant": true,
                     "default": 781000000
                 },
                 "RP": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "MP": {
+                    "units": "ppb",
                     "default": 4e-06
                 },
                 "CH2Cl2": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "GLYC": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "LISOPOH": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "ISOPNOO2": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "AROMP5": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "BrNO3": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "CFC11": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "HCl": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "NO2": {
+                    "units": "ppb",
                     "default": 0.0004
                 },
                 "ETO2": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "R4O2": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "ClNO2": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "BENZ": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "IONO": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "RCOOH": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "I": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "IHOO4": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "PROPNN": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "HOBr": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "IDCHP": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "NO3": {
+                    "units": "ppb",
                     "default": 4e-06
                 },
                 "AROMP4": {
+                    "units": "ppb",
                     "default": 0
                 },
                 "SALCAL": {
+                    "units": "ppb",
                     "default": 1e-09,
                     "description": "Held at 1e-9 rather than 0 as a denominator guard (mdl-79g): reaction R4's rate is k_mt4/SALCAL, so a 0 initial value makes the first RHS evaluation 0/0 and the whole RHS non-finite. SALCAL is also R4's own substrate, so the division cancels the mass-action factor and the term reduces to k_mt4*O3*SO2 -- the singularity is removable and any positive value collapses it. The value is inert here: SALCAL is produced by no reaction and consumed only through k_mt4..k_mt6, all of which default to 0. 1e-9 matches the seed the analyses in this file already use. Remove this default once the substrate-detection heuristic drop (mdl-79g) lands on EarthSciAST main and R4's division is gone."
                 },
                 "INO": {
+                    "units": "ppb",
                     "default": 0
                 }
             },
