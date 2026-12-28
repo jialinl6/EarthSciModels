@@ -12,6 +12,12 @@ A second way to get the photolysis rates, beside the table Fast-JX (`../fastjx_i
 The cross sections and the 13 photolysis rates are the same in both: the column component only replaces the 18 band
 fluxes (`FJColumn.Fc_<band>` -> `FastJX.Fin_<band>`).
 
+## License
+
+The component `../fjreal_c3L30.esm`, its generator `gen_fjreal.py` and `constants/cloudj_constants.json` are ported from
+[Cloud-J](https://github.com/geoschem/cloud-j) and are under GPL-3.0, not under this repository's MIT License. See
+[LICENSE](../../../../LICENSE) and [the GPL-3.0 text](../../../../LICENSES/GPL-3.0.txt).
+
 ## Using it
 
 Run the model file that mounts the component instead of the base model file. The generator writes both:

@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-only
+# Ported from Cloud-J 8.0.2 (https://github.com/geoschem/cloud-j), with changes; see LICENSE at the repository root.
 """GENERATOR OF THE COLUMN FAST-JX COMPONENT (FJColumn). This file lies in
 EarthSciModels/components/gaschem/fastjx/column/ and writes
 
