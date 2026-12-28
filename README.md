@@ -120,4 +120,5 @@ When in doubt: AST.
 
 ## License
 
-See [LICENSE](LICENSE).
+MIT, except for the files ported from Cloud-J (the column Fast-JX component), which are under GPL-3.0.
+See [LICENSE](LICENSE) for the list.
